@@ -1,0 +1,78 @@
+:root {
+  --bg: #0f1117;
+  --panel: #1a1d27;
+  --text: #e8e9ed;
+  --muted: #9aa0ac;
+  --green: #2ecc71;
+  --red: #e74c3c;
+  --idle: #566;
+  --accent: #4f8cff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: 24px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+h1 { font-size: 1.4rem; margin: 0; }
+
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  background: var(--idle);
+}
+
+.status-badge.recognized { background: var(--green); color: #06260f; }
+.status-badge.unknown { background: var(--red); color: #2a0808; }
+.status-badge.idle { background: var(--idle); }
+
+.summary {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: var(--panel);
+  border-radius: 10px;
+  padding: 16px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card .label { color: var(--muted); font-size: 0.8rem; }
+.card .value { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.attendance-table th, .attendance-table td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid #262a36;
+  font-size: 0.9rem;
+}
+
+.attendance-table th { color: var(--muted); font-weight: 600; }
